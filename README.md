@@ -1014,13 +1014,13 @@ __Other cosmic developments:__
   - Marvel Universe: The End #1-6
   - Thanos #1-6 (_Hunger, Galactus_)
 
-### Classic X-Men (113 issues)
+### Classic X-Men (142 issues)
 
 Uncanny X-Men  (UXM) #50-52 (_Dorna is Magneto's daughter_) [#50-51 are drawn by Jim Steranko, who also introduced the new X-Men logo in #50's cover]
 
 UXM #55-63, 65-66 (_Havok, the Sentinels, Sauron, the Savage Land, return of Prof. X, Hulk_) [X-Men by Roy Thomas and Neal Adams, with contributions from Dennis O'Neil and Sal Buscema] __[Favourite]__
 
-X-Men (1991) #94.2 + X-Men: Hidden years #1-22
+X-Men (1991) #94.2 + X-Men: Hidden years #1-22 __[Favourite]__
 
 Amazing Adventures #11 (_Hank becomes furry Beast_)
 
@@ -1068,7 +1068,7 @@ UXM #125-128 (_The Proteus saga_)
 
 Classic X-Men #34 (_the Hellfire club_)
 
-UXM #129-137 (_The Dark Phoenix Saga_)
+UXM #129-137 (_The Dark Phoenix Saga_) __[Favourite]__
 
 UXM #138 (_Scott leaves the X-Men_) [this issue is essentially a recap of the X-Men adventures to date_]
 
@@ -1096,12 +1096,36 @@ UXM #161 (_Young Xavier and Magneto vs Hydra_)
 
 X-Men Annual #6 (_Return of Dracula_)
 
+UXM #161-167 (_The Brood Saga_)
+
+OGN: God Loves, Man Kills __[Favourite]__
+
+Marvel Team-Up #100 (_Introduction of Karma_) [this story happens earlier during Claremont's run, but it is irrelevant to the X-Men continuity until now]
+
+The New Mutants OGN + New Mutants #1-3 [these stories happen in parallel with UXM #165 and #166]
+
+NM #4 (_Peter_)
+
+UXM #168
+
+NM #5-6 (_Viper and the Silver Samurai_)
+
+UXM #169-171 (_The Morlocks, Madelyne Pryor, Rogue joins the X-Men_)
+
+Wolverine #1-4 (_Wolverine vs the clan Yashida_)
+
+UXM #172-175 (_The X-Men meet Wolverine in Japan, Jason Wyngarde, wedding of Scott and Madelyne _)
+
+UXM #176 (_Scott and Madelyne's honeymoon_)
+
 Notes:
 - Prof. X is believed dead prior to UXM #50.
 - Prior to Giant Size X-Men #1, Beast joins the Avengers.
 - Classic X-Men contains back-up stories exploring the dynamics among the X-Men behind the scenes of issues 94-138.
+- UXM #167 happens right after F4 #250.
+- "God loves, man kills" is difficult to place chronologically. The best place is immediately after the Brood saga. However, Claremont himself declared that he wrote it as if it could be read by anyone without familiarity with the regular timeline.
 
-### Classic Marvel Era (1961-1998)
+# Classic Marvel Era (1961-1998)
 
 #### Thor (133 issues)
 
