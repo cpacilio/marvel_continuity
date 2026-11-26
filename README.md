@@ -1204,9 +1204,11 @@ Tomb of Dracula #44, Doctor Strange #14, 59-62 (_Dracula, Darkholders_)
 
 Doctor Strange and Doctor Doom: Triumph and Torment (_Strange helps to free Doom's mother's soul from Hell_)
 
-### Marvel Knights (59 issues)
+### Marvel Knights (71 issues)
 
 __Punisher:__
+
+Punisher: War Zone (1992) #1-6
 
 Punisher (2000) #1-12 (_Welcome back Frank_)
 
@@ -1235,6 +1237,8 @@ BP #35-38 (_Death of Killmonger_)
 BP #39-41 (_Skrull Invasion_)
 
 BP Annual (2008) 1
+
+Marvel Knights: The world to come #1-6
 
 __Sentry:__
 
