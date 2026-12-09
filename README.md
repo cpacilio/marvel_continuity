@@ -876,6 +876,7 @@ __F4 by Jonathan Hickman:__
 - #611 (_Return of Doom, future Valeria leaves_) + FF #23 (_future Franklin leaves_)
 
 Notes: 
+- Uncanny X-Men #167 happens between F4 #250 and #251. Here we see Lilandra appearing to Reed Richards and threatening him for having spared Galactus' life.
 - In F4 #266 Bruce Banner says that his wife is dying, however, that is a wrongly attributed balloon. The balloon is supposed to be spoken by Reed Richards.
 - F4 #554 happens after Mighty Avengers #11
 - F4 #566 happens after Secret Invasion: Dark Reign and Dark Avengers #1-4
@@ -1132,7 +1133,7 @@ Notes:
 - Prof. X is believed dead prior to UXM #50.
 - Prior to Giant Size X-Men #1, Beast joins the Avengers.
 - Classic X-Men contains back-up stories exploring the dynamics among the X-Men behind the scenes of issues 94-138.
-- UXM #167 happens right after F4 #250.
+- UXM #167 happens between F4 #250 and #251.
 - "God loves, man kills" is difficult to place chronologically. The best place is immediately after the Brood saga. However, Claremont himself declared that he wrote it as if it could be read by anyone without familiarity with the regular timeline.
 
 # Classic Marvel Era (1961-1998)
