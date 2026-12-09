@@ -250,7 +250,7 @@ _Afterwards, Peter David became the regular writer for a decade, probably the lo
 
 Hulk: Future Imperfect #1-2
 
-### Spider-Man (541 issues)
+### Spider-Man (546 issues)
 
 #### Silver Age (1962-1973)
 
@@ -632,6 +632,10 @@ AMS-3 #1-5 (_Introduction of Silk_)
 Spider-Man 2099 (2014) #1-4 (_Miguel adjustes to his new life in 2014_)
 
 Spider-Man 2099 #9-10 (_Hulk Maestro_) + #11-12 (_Cure of Tempest_)
+
+_Secret Wars happens here_
+
+Spider-Men II #1-5 (_Taskmaster, 616 Miles Morales_)
 
 #### Notes
 - SM Ch.One #3 portrays the events of ASM #2 but it also reveals the truth behind the aliens, borrowing from the flaskback scenes originally portrayed in PPSSM #51.
