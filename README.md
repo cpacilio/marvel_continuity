@@ -50,7 +50,7 @@ Notable examples are the _Spider-Man: Back in black_ and _Spider-Man: One more d
 
 ## Marvel Universe Reading Order
 
-### Daredevil (288 issues)
+### Daredevil (300 issues)
 
 Origin story:
 There are many versions of DD's origins. I prefer:
@@ -116,6 +116,8 @@ Elektra: Assassin #1-8
 [A surreal book whose place in the continuity is discussed. Some place it before Miller's run on DD, some place it here.]
 
 DD (1998) #1-8 (_Guardian Devil_)
+
+Daredevil and Captain America: Dead on arrival.
 
 DD #9-11, 13-15 (_Introduction of Echo, fall of the Kingpin_) [DD #12 is optional]
 
@@ -210,12 +212,18 @@ Shadowland:
 
 Daredevil: Reborn #1-4
 
+Daredevil: End of Days #1-8 [this is an alternate future storyline set after Bendis' run]
+
+__Daredevil by Mark Waid:__
+- DD #1-3 (_Klaw_)
+
 Notes:
-- Alias #11-15 has many elements from Twin Peaks.
+- DD #319-325 (_Fall from Grace_) marks the return of Elektra drom the grave. This is a bad story to me, period. I would have preferred to just know that Elektra is alive and has returned, without reading this story.
+-  Alias #11-15 has many elements from Twin Peaks.
 - DD (1998) #36 overlaps with Alias #15. The two issues depict the same scene (Natasha visiting Matt) from two different perspectives.
 - While not explicitly stated, Lady Bullseye's origin's flashback is most logically placed right after Frank Miller’s run, between Daredevil 199 and 200, when Bullseye had been brought to Japan.
 
-### Hulk (36 issues)
+### Hulk (38 issues)
 
 Hulk: Gray #1-6 (_Hulk's origin_) __[Favourite]__
 
@@ -239,6 +247,8 @@ _John Byrne's run on the Hulk was interrupted by an editorial decision, which by
 IH #324-330 (_Rick becomes the Hulk, Bruce becomes Grey Hulk, death of general Ross_)
 
 _Afterwards, Peter David became the regular writer for a decade, probably the longest writing tenure in Marvel's history._
+
+Hulk: Future Imperfect #1-2
 
 ### Spider-Man (541 issues)
 
@@ -1256,6 +1266,8 @@ Wolverine: The Origin #1-6
 
 Wolverine (2003) #1-
 
+Logan (2008) #1-3 (_Wolverine returns to Japan_)
+
 Wolverine (2003) #66-72 + Old Man Logan: Giant Size (_Old Man Logan_)
 
 ### X-Men Modern Era (2001-) (134 issues)
@@ -1805,6 +1817,7 @@ Secret Wars:
 - Secret Wars #7-9
 
 Notes:
+- in Avengers (2012) #6, Spider-Man is definitely the Superior Spider-Man, because he is an asshole.
 - You don't need to read Avengers to follow New Avengers, but for Avengers #28-34, (TB updated)
 - Strictly speaking, the events in Avengers #29-34 occur immediately after Original Sin #2. However, they are largely independent of the main event. Moreover, the feelings of Cap and the other Avengers towards the Illuminati at the end of Avengers #34 do not align with the continuation of Original Sin. Since you cannot resolve the inconsistency, you can at least aim at a smooth reading, which definitely corresponds to reading Avengers #29-34 after the conclusion of Original Sin.
 - In New Avengers #23 we are gently updated on the status of some Marvel Universe events happened in the recent past on other titles: Beast brought the past X-Men into the present, and Valeria moved in Doom's castle in Latveria.
