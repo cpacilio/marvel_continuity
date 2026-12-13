@@ -1029,7 +1029,7 @@ __Other cosmic developments:__
   - Marvel Universe: The End #1-6
   - Thanos #1-6 (_Hunger, Galactus_)
 
-### Classic X-Men (142 issues)
+### Classic X-Men (161 issues)
 
 Uncanny X-Men  (UXM) #50-52 (_Dorna is Magneto's daughter_) [#50-51 are drawn by Jim Steranko, who also introduced the new X-Men logo in #50's cover]
 
@@ -1133,12 +1133,46 @@ UXM #172-175 (_The X-Men meet Wolverine in Japan, Jason Wyngarde, wedding of Sco
 
 UXM #176 (_Scott and Madelyne's honeymoon_)
 
+UXM #177-178 (_Mystique attacks the X-Men_)
+
+UXM #179 (_Kitty and Caliban_)
+
+_Secret Wars happens here_
+
+UXM #181 (_Dragon attacks Japan_)
+
+UXM #183 (_Peter breaks up with Kitty, fights with the Juggernaut in a bar_)
+
+NM #18-21 (_Demon Bear Saga_)
+
+UXM #184 (_Introduction of Rachel_)
+
+Classic X-Men #44 (_Flashback of Rogue and Mystique_)
+
+UXM #185 (_Storm is hit by Forge's neutralizer_)
+
+UXM #186 (_Lifedeath 1_)
+
+UXM #187-188 (_Dire Wraiths_)
+
+UXM #192 (_Arrival of Magus_)
+
+UXM #193 (_James Proudstar_)
+
+_Secret Wars II starts here_
+
+UXM #196 (_Life attempt to Charles Xavier_)
+
+UXM #198 (_Lifedeath 2_)
+
 Notes:
 - Prof. X is believed dead prior to UXM #50.
 - Prior to Giant Size X-Men #1, Beast joins the Avengers.
 - Classic X-Men contains back-up stories exploring the dynamics among the X-Men behind the scenes of issues 94-138.
 - UXM #167 happens between F4 #250 and #251.
 - "God loves, man kills" is difficult to place chronologically. The best place is immediately after the Brood saga. However, Claremont himself declared that he wrote it as if it could be read by anyone without familiarity with the regular timeline.
+- UXM #183 happens after Amazing Spider-Man #230 (_Nothing can stop the Juggernaut_)
+- UXM #187-188 happens durint the "Casket of ancient winters" storyline from Walt Simonson's Thor.
 
 # Classic Marvel Era (1961-1998)
 
