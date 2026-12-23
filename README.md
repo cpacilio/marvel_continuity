@@ -223,7 +223,7 @@ Notes:
 - DD (1998) #36 overlaps with Alias #15. The two issues depict the same scene (Natasha visiting Matt) from two different perspectives.
 - While not explicitly stated, Lady Bullseye's origin's flashback is most logically placed right after Frank Miller’s run, between Daredevil 199 and 200, when Bullseye had been brought to Japan.
 
-### Hulk (38 issues)
+### Hulk (39 issues)
 
 Hulk: Gray #1-6 (_Hulk's origin_) __[Favourite]__
 
@@ -239,6 +239,8 @@ Hulk by Bill Mantlo: __[Favourite]__
 - IH #310-311 (_Bruce's consciousness returns_)
 - IH #312 (_Flashback of Bruce's childhood abuses_)
 - IH #313 + Alpha Flight #29 (_Hulk returns to Earth_)
+
+OGN: The Incredible Hulk and the Thing [this is a very good comic book by Jim Starlin and Bernie Wrightson]
 
 Hulk Annual #14 (_Fat-man_) + IH #314-319 (_Bruce separated from Hulk, the Hulkbusters, wedding of Bruce and Betty_) [these issues are Byrne's brief Hulk run]
 
@@ -886,6 +888,7 @@ Notes:
 - F4 #566 happens after Secret Invasion: Dark Reign and Dark Avengers #1-4
 - In F4 #584 Reed is monitoring the Fault, a rift in spacetime formed at the end of War of Kings.
 - F4 #588 happens before Fear Itself. I would put Fear Itself before FF #1, but it's not an essential reading.
+- Before Hickman's run, Dr. Doom's intelligence was severely weakened after a confrontation with the Intelligentia in Fall of the Hulks: Alpha.
 - Silver Surfer (2011) #1-5 happens between FF 3 and 4.
 - Jonathan Hickman's run on serves also as a restoration of the status of Marvel Cosmic. When the run started, Annihilus had been reverted to an egg and the Supreme Intelligence had been killed during the Annihilation event, the Inhumans had left the Solar System to conquer the Kree Empire, Crystal was married to Ronan, and Thanos was trapped and presumably dead within the Fault. By the end of his run, Hickman put almost everything back in place bar Thanos (who would however be restored into the main continuity during Hickman's first Avengers event).
 
@@ -1029,7 +1032,7 @@ __Other cosmic developments:__
   - Marvel Universe: The End #1-6
   - Thanos #1-6 (_Hunger, Galactus_)
 
-### Classic X-Men (161 issues)
+### Classic X-Men (171 issues)
 
 Uncanny X-Men  (UXM) #50-52 (_Dorna is Magneto's daughter_) [#50-51 are drawn by Jim Steranko, who also introduced the new X-Men logo in #50's cover]
 
@@ -1155,15 +1158,23 @@ UXM #186 (_Lifedeath 1_)
 
 UXM #187-188 (_Dire Wraiths_)
 
+NM #22-25 (_Cloak and Dagger_)
+
 UXM #192 (_Arrival of Magus_)
 
 UXM #193 (_James Proudstar_)
+
+NM #26-28 (_David Haller_)
+
+New Mutants: War Children [2019 one-shot by Claremont and Sienkiewicz]
 
 _Secret Wars II starts here_
 
 UXM #196 (_Life attempt to Charles Xavier_)
 
 UXM #198 (_Lifedeath 2_)
+
+UXM #199-200 (_Trial of Magneto_)
 
 Notes:
 - Prof. X is believed dead prior to UXM #50.
@@ -1173,6 +1184,8 @@ Notes:
 - "God loves, man kills" is difficult to place chronologically. The best place is immediately after the Brood saga. However, Claremont himself declared that he wrote it as if it could be read by anyone without familiarity with the regular timeline.
 - UXM #183 happens after Amazing Spider-Man #230 (_Nothing can stop the Juggernaut_)
 - UXM #187-188 happens durint the "Casket of ancient winters" storyline from Walt Simonson's Thor.
+- NM #23 happens after UXM #188, because we see Magneto already rescued by Lee.
+- NM #26 happens after UXM #193 and before #196.
 
 # Classic Marvel Era (1961-1998)
 
