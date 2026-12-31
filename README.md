@@ -892,7 +892,7 @@ Notes:
 - Silver Surfer (2011) #1-5 happens between FF 3 and 4.
 - Jonathan Hickman's run on serves also as a restoration of the status of Marvel Cosmic. When the run started, Annihilus had been reverted to an egg and the Supreme Intelligence had been killed during the Annihilation event, the Inhumans had left the Solar System to conquer the Kree Empire, Crystal was married to Ronan, and Thanos was trapped and presumably dead within the Fault. By the end of his run, Hickman put almost everything back in place bar Thanos (who would however be restored into the main continuity during Hickman's first Avengers event).
 
-### Classic Avengers (1963-) (281 issues)
+### Classic Avengers (1963-) (299 issues)
 
 Avengers #3-4 (_Avengers vs Sub-Mariner & Hulk, Capt. America awakens_)
 
@@ -938,6 +938,8 @@ __West Coast Avengers by John Byrne:__
 - #53-55 (_Acts of vengeance_)
 - #56-57 (_Wanda turned evil reunites with Pietro and Magneto_)
 - #60-62 (_Final battle against Immortus, healing of Wanda_) [these issues are authored by Roger Stern and Paul Ryan, but they conclude the Immortus subplot left open by John Byrne]
+
+Iron-Man #258-266 (_Armor Wars II_) [story by John Byrne and art by JRJR. Not a masterpiece, but surely an excellent narrative] (place it after Vision Quest storyline)
 
 __Infinity trilogy by Jim Starlin:__
 
@@ -1396,7 +1398,7 @@ Astonishing X-Men #13-24 + Giant Size Astonishing X-Men #1
 - Astonishing X-Men #13: Maria Hill is deputy of Shield, therefore it happens after Secret War; the Sentinels do not guard the school 
 - Giant Size Astonishing X-Men #1: the fate of Danger is left unknown (Danger comes back after Secret Invasion in X-Men Legacy #220)
 
-### New Avengers Era (2004-2012) (604 issues)
+### New Avengers Era (2004-2012) (623 issues)
 
 Thor #80-85 (_Ragnarok_)
 
@@ -1485,6 +1487,15 @@ New Avengers #27-32 (_The Hand and Elektra_)
 Mighty Avengers #7-8 (_Venom virus_)
 
 New Avengers #33-37 (_Venom virus, the Hood_)
+
+__Iron Fist by Fraction, Brubaker, and Aja:__
+- Civil War: Choosing sides
+- The Immortal Iron Fist #1-6 (_Hydra, Orson Randall, Davos_)
+- The Immortal Iron Fist #7 (_Story of a Iron Fist from the past_)
+- The Immortal Iron Fist #8-9 + Annual #1 + #10-14 (_The immortal cities of heaven_)
+- The Immortal Iron Fist #15 (_Story of another Iron Fist from the past_)
+- The Immortal Iron Fist #16 (_Epilogue_)
+- The Immortal Iron Fist: the origin of Danny Rand
 
 Migthy Avengers #9-11 (_Attack to Latveria, Doom arrested_)
 
