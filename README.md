@@ -1189,7 +1189,7 @@ Notes:
 - NM #23 happens after UXM #188, because we see Magneto already rescued by Lee.
 - NM #26 happens after UXM #193 and before #196.
 
-# Classic Marvel Era (1961-1998)
+### Classic Marvel Era (1961-1998)
 
 #### Thor (133 issues)
 
